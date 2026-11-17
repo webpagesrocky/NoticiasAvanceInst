@@ -1,12 +1,42 @@
 [
   {
+    "titulo": "Subastarán 70 obras de arte en Mexicali a beneficio de VIFAC",
+    "url": "https://www.elimparcial.com/mxl/mexicali/2026/11/10/subastaran-70-obras-de-arte-en-mexicali-a-beneficio-de-vifac/",
+    "fuente": "El Imparcial",
+    "fecha": "2026-11-10",
+    "eje": "Filantropia y responsabilidad social",
+    "semaforo": "verde",
+    "nueva": true,
+    "resumen": "La segunda edición de SANARTE 2026 subastará el 12 de noviembre en la Casa de la Cultura de Mexicali 70 obras donadas por 50 artistas locales y nacionales a beneficio de VIFAC, asociación que apoya a mujeres embarazadas en situación vulnerable y que cumple 20 años en la ciudad; el acceso es un donativo de 1,000 pesos."
+  },
+  {
+    "titulo": "Promueve Secretaría de Salud la donación de órganos en los juegos de Águilas de Mexicali en el Nido",
+    "url": "https://www.elimparcial.com/mxl/mexicali/2026/11/10/promueve-secretaria-de-salud-la-donacion-de-organos-en-los-juegos-de-aguilas-de-mexicali-en-el-nido/",
+    "fuente": "El Imparcial",
+    "fecha": "2026-11-10",
+    "eje": "Gobierno",
+    "semaforo": "verde",
+    "nueva": true,
+    "resumen": "La Secretaría de Salud de Baja California impulsa la donación de órganos con la campaña \"Jonrón por la donación\", junto con Águilas de Mexicali y Fundación Telcel, con módulos de registro de donantes voluntarios los días 10, 11 y 12 de noviembre en el Nido de los Águilas y la participación de una persona trasplantada en el partido."
+  },
+  {
+    "titulo": "Punta Colonet, desaladora y reducción de edad para jubilación de policías, las \"joyas\" de Marina en su V Informe",
+    "url": "https://zetatijuana.com/2026/11/punta-colonet-desaladora-y-reduccion-de-edad-para-jubilacion-de-policias-las-joyas-de-marina-en-su-v-informe/",
+    "fuente": "Zeta Tijuana",
+    "fecha": "2026-11-07",
+    "eje": "Gobierno",
+    "semaforo": "amarillo",
+    "nueva": true,
+    "resumen": "En su V Informe, la gobernadora Marina del Pilar destacó el puerto de Punta Colonet (más de 40 mil mdp) y anunció una iniciativa para que los policías se jubilen a los 25 años de servicio, con un fideicomiso de más de mil millones de pesos previsto para 2028; la reforma sigue pendiente de aprobación y las cifras son del propio gobierno."
+  },
+  {
     "titulo": "Inician construcción de desalinizadora de Rosarito con inversión de 15 mil mdp",
     "url": "https://www.elimparcial.com/mxl/mexicali/2026/11/07/inician-construccion-de-desalinizadora-de-rosarito-con-inversion-de-15-mil-mdp/",
     "fuente": "El Imparcial",
     "fecha": "2026-11-07",
     "eje": "Gobierno",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "En su quinto informe, la gobernadora Marina del Pilar destacó el inicio de la construcción de la desalinizadora de Playas de Rosarito (más de 15 mil mdp), que elevaría hasta 45% la disponibilidad de agua en Tijuana, Rosarito y Ensenada, y anunció una iniciativa para que los policías se jubilen a los 25 años de servicio, pendiente de aprobación en el Congreso."
   },
   {
@@ -16,7 +46,7 @@
     "fecha": "2026-11-06",
     "eje": "Gobierno",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "El secretario general de Gobierno, Juan José Pon Méndez, entregó al Congreso el quinto informe de la gobernadora Marina del Pilar, con apoyos a más de 325 mil estudiantes, 335 mil desayunos diarios y una inversión pública proyectada de 61,584 mdp que incluye la desaladora de Rosarito (más de 15 mil mdp) y el megapuerto de Punta Colonet (más de 41 mil mdp); las cifras son del propio gobierno."
   },
   {
@@ -26,7 +56,7 @@
     "fecha": "2026-11-03",
     "eje": "Gobierno",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "El quinto informe estatal reporta más de 61 mil millones de pesos invertidos entre 2022 y 2026 en agua, vivienda, movilidad e infraestructura social en los siete municipios, con 197 km de carreteras estatales rehabilitadas, 67 obras hidráulicas y 288 planteles educativos rehabilitados; las cifras son del informe oficial."
   },
   {
@@ -36,7 +66,7 @@
     "fecha": "2026-11-02",
     "eje": "Gobierno",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "En su quinto informe, la gobernadora presentó obras hídricas por unos 15,617 mdp con recursos públicos federales y estatales (3,000 mdp para el Río Tijuana y más de 1,578 mdp en San Quintín), y el Gobierno Federal entregó títulos de concesión de agua a 30 años a Tijuana, Tecate, Rosarito, Ensenada y Mexicali."
   },
   {
@@ -46,7 +76,7 @@
     "fecha": "2026-11-05",
     "eje": "Agropecuario",
     "semaforo": "rojo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "Productores de trigo del Valle de Mexicali pidieron que los gobiernos federal y estatal definan fechas de pago de los apoyos comprometidos (1,800 pesos por tonelada de trigo panificable, 200 adicionales por bajos rendimientos y 430 para trigo cristalino) y que aumente el presupuesto agrícola, además de instalar una mesa de trabajo."
   },
   {
@@ -56,7 +86,7 @@
     "fecha": "2026-11-06",
     "eje": "Agropecuario",
     "semaforo": "rojo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "En una mesa interinstitucional de la Comisión de Agricultura del Congreso, productores del Valle de Mexicali pidieron ampliar el programa de incorporación de paja de trigo (cerca de 27 mil hectáreas), mantener los apoyos compensatorios para diésel, llantas y equipo, gestionar pagos federales pendientes y acceder a financiamiento a tasa cero."
   },
   {
@@ -66,7 +96,7 @@
     "fecha": "2026-11-04",
     "eje": "Camaras empresariales",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "Mexicali será sede del Encuentro Empresarial AMEXME Región Noroeste II 2026, del 17 al 19 de noviembre, con más de 300 participantes de cinco capítulos (Mexicali, Tijuana, Los Cabos, San Luis Río Colorado y Puerto Peñasco), capacitación, networking, expo comercial de entrada libre y Gala de la Mujer. También reportado por Industrial News BC."
   },
   {
