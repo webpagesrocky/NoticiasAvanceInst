@@ -1,12 +1,62 @@
 [
   {
+    "titulo": "Crece 25.8% inversión extranjera en BC consolidando liderazgo nacional",
+    "url": "https://www.periodismonegro.mx/2026/11/26/crece-25-8-inversion-extranjera-en-bc-consolidando-liderazgo-nacional/",
+    "fuente": "Periodismo Negro",
+    "fecha": "2026-11-26",
+    "eje": "Inversion entrante / expansiones",
+    "semaforo": "verde",
+    "nueva": true,
+    "resumen": "Baja California captó 2,362 millones de dólares de inversión extranjera directa de enero a septiembre de 2026, 25.8% más (484 millones adicionales) y cuarto lugar nacional, según cifras preliminares de la Secretaría de Economía federal que difundió el secretario estatal Kurt Honold. También reportado por Industrial News BC."
+  },
+  {
+    "titulo": "Congreso de Baja California aprueba calendario de comparecencias para analizar paquete fiscal 2027",
+    "url": "https://www.sandiegored.com/noticia/congreso-de-baja-california-aprueba-calendario-de-comparecencias-para-analizar-paquete-fiscal-2027/",
+    "fuente": "San Diego Red",
+    "fecha": "2026-11-26",
+    "eje": "Hacienda",
+    "semaforo": "amarillo",
+    "nueva": true,
+    "resumen": "El Pleno del Congreso estatal aprobó el calendario de comparecencias del 2 al 10 de diciembre para analizar las leyes de ingresos y los presupuestos de egresos de 2027, con los siete ayuntamientos, organismos autónomos y poderes; Tijuana abre el 2 de diciembre y la Secretaría de Hacienda cierra el 10."
+  },
+  {
+    "titulo": "Recortes a salud y agua para BC en el Presupuesto 2027",
+    "url": "https://podermx.tv/politica-sociedad/recortes-a-salud-y-agua-para-bc-en-el-presupuesto-2027/",
+    "fuente": "PoderMX",
+    "fecha": "2026-11-23",
+    "eje": "Hacienda",
+    "semaforo": "rojo",
+    "nueva": true,
+    "resumen": "La diputada federal panista Eva María Vásquez denunció que el Presupuesto de Egresos 2027 recorta para Baja California la salud (de 1,186 a 651 mdp, -47.2%), el agua potable y saneamiento (de 7,500 a 2,000 mdp, -74.4%) y el Distrito de Riego 014 (de 885.5 mdp a cero); son cifras de una legisladora de oposición que la nota no verifica."
+  },
+  {
+    "titulo": "Proyecta Baja California atracción de 20 empresas y más de 2,100 empleos con cuatro nuevos parques industriales en Tijuana",
+    "url": "https://bieninformado.mx/proyecta-baja-california-atraccion-de-20-empresas-y-mas-de-2100-empleos-con-cuatro-nuevos-parques-industriales-en-tijuana/",
+    "fuente": "Bien Informado",
+    "fecha": "2026-11-23",
+    "eje": "Inversion entrante / expansiones",
+    "semaforo": "verde",
+    "nueva": true,
+    "resumen": "El estado prevé la llegada de 20 empresas y más de 2,100 empleos directos con cuatro nuevos parques industriales en Tijuana (ATISA Park Tijuana South, La Herradura Norte, HubsPark y Natura), con más de 6.5 millones de pies cuadrados; son estimaciones oficiales, sin nombres de firmas ni montos confirmados, y la IED del primer semestre superó los 1,700 mdd."
+  },
+  {
+    "titulo": "Dona empresa 410 mil pesos en materiales para mejorar viviendas",
+    "url": "https://podermx.tv/ciudad/dona-empresa-410-mil-pesos-en-materiales-para-mejorar-viviendas/",
+    "fuente": "PoderMX",
+    "fecha": "2026-11-21",
+    "eje": "Filantropia y responsabilidad social",
+    "semaforo": "verde",
+    "nueva": true,
+    "resumen": "El Gobierno de Mexicali recibió de Estructuras y Perfiles (Grupo EyP) una donación en especie de 410 mil pesos en materiales de construcción e impermeabilizantes, que BISOM canalizará a familias vulnerables; aún no se informa cuántas familias serán beneficiadas. También reportado por Periodismo Negro."
+  },
+  {
     "titulo": "Fundación Castro-Limón busca 13 mdp para niños con cáncer durante 7 años",
     "url": "https://grupoanimal.mx/baja-california/sociedad/fundacion-castro-limon-busca-13-mdp-para-atender-a-4-ninos-con-cancer-durante-7-anos",
     "fuente": "Grupo Animal",
     "fecha": "2026-11-01",
     "eje": "Filantropia y responsabilidad social",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "La Fundación Castro-Limón busca recaudar 13 millones de pesos con la campaña \"Procura 2026\" (del 1 de noviembre al 6 de enero) para financiar el tratamiento de 4 menores con cáncer, que cuesta entre 2.5 y 2.7 millones por paciente durante 7 a 8 años; atiende a 92 pacientes y cuenta con empresas de Baja California que apoyan con redondeos en caja y productos con causa."
   },
   {
@@ -16,7 +66,7 @@
     "fecha": "2026-08-26",
     "eje": "Camaras empresariales",
     "semaforo": "amarillo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "Salvador Maese Barraza, presidente de Index Mexicali, oficializó su candidatura única a la presidencia nacional de Index para 2027-2028; Index agrupa a más de 1,200 empresas manufactureras de exportación en 19 asociaciones regionales. La nota es de agosto y no reporta el resultado de la elección prevista para el 28 de octubre."
   },
   {
