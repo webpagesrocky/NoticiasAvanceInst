@@ -1,12 +1,22 @@
 [
   {
+    "titulo": "Docente de CETYS Mexicali participa en competencia internacional de casos empresariales EVOLVE XIV 2026",
+    "url": "https://www.cetys.mx/noticias/docente-de-cetys-mexicali-participa-en-competencia-internacional-de-casos-empresariales-evolve-xiv-2026/",
+    "fuente": "CETYS Noticias",
+    "fecha": "2026-10-30",
+    "eje": "Empresas y lideres establecidos",
+    "semaforo": "amarillo",
+    "nueva": true,
+    "resumen": "La Dra. K. Michelle Lazcano Alvarez, docente de la Escuela de Administración y Negocios de CETYS Campus Mexicali, participó en línea en la competencia internacional de casos EVOLVE XIV 2026 con su caso \"Dinamik Financial\", seleccionado para publicación por ASM Group of Institutes, entre participantes de seis países; es una nota académica sin cifras económicas."
+  },
+  {
     "titulo": "Norma asegura que no aumentará impuestos; diputada le reclama falta de atención ciudadana",
     "url": "https://zetatijuana.com/2026/12/norma-asegura-que-no-aumentara-impuestos-diputada-le-reclama-falta-de-atencion-ciudadana/",
     "fuente": "Zeta Tijuana",
     "fecha": "2026-12-04",
     "eje": "Hacienda",
     "semaforo": "amarillo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "En su comparecencia ante el Congreso, la alcaldesa de Mexicali, Norma Bustamante, aseguró que no habrá nuevos impuestos y que la Ley de Ingresos 2027 será de 7,400 mdp (2% o 140 mdp más que en 2026); una diputada le reclamó falta de atención ciudadana y se cuestionó un préstamo de corto plazo de más de 200 mdp, liquidable al 15 de junio de 2027."
   },
   {
@@ -16,7 +26,7 @@
     "fecha": "2026-11-14",
     "eje": "Hacienda",
     "semaforo": "amarillo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "El Cabildo de Tijuana aprobó la Ley de Ingresos 2027 con una recaudación prevista de 13,458 mdp, un crédito revolvente de hasta 200 mdp para contingencias por El Niño (que el alcalde Ismael Burgueño dijo que \"no es deuda\") y una concesión de 7 años a ISA Corporativo para el mantenimiento de puentes, con una abstención."
   },
   {
@@ -187,7 +197,7 @@
     "eje": "Camaras empresariales",
     "semaforo": "verde",
     "nueva": false,
-    "resumen": "Mexicali será sede del Encuentro Empresarial AMEXME Región Noroeste II 2026, del 17 al 19 de noviembre, con más de 300 participantes de cinco capítulos (Mexicali, Tijuana, Los Cabos, San Luis Río Colorado y Puerto Peñasco), capacitación, networking, expo comercial de entrada libre y Gala de la Mujer. También reportado por Industrial News BC."
+    "resumen": "Mexicali será sede del Encuentro Empresarial AMEXME Región Noroeste II 2026, del 17 al 19 de noviembre, con más de 300 participantes de cinco capítulos (Mexicali, Tijuana, Los Cabos, San Luis Río Colorado y Puerto Peñasco), capacitación, networking, expo comercial de entrada libre y Gala de la Mujer. También reportado por Industrial News BC y La Voz de la Frontera."
   },
   {
     "titulo": "Impulsa Economía e Innovación a emprendimientos de Mexicali con \"Capital Semilla 2026\"",
