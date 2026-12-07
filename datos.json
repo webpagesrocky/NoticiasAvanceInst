@@ -1,12 +1,32 @@
 [
   {
+    "titulo": "Norma asegura que no aumentará impuestos; diputada le reclama falta de atención ciudadana",
+    "url": "https://zetatijuana.com/2026/12/norma-asegura-que-no-aumentara-impuestos-diputada-le-reclama-falta-de-atencion-ciudadana/",
+    "fuente": "Zeta Tijuana",
+    "fecha": "2026-12-04",
+    "eje": "Hacienda",
+    "semaforo": "amarillo",
+    "nueva": true,
+    "resumen": "En su comparecencia ante el Congreso, la alcaldesa de Mexicali, Norma Bustamante, aseguró que no habrá nuevos impuestos y que la Ley de Ingresos 2027 será de 7,400 mdp (2% o 140 mdp más que en 2026); una diputada le reclamó falta de atención ciudadana y se cuestionó un préstamo de corto plazo de más de 200 mdp, liquidable al 15 de junio de 2027."
+  },
+  {
+    "titulo": "Cabildo de Tijuana aprueba Ley de Ingresos 2027; se prevé captar más de 13 mil 458 mdp",
+    "url": "https://zetatijuana.com/2026/11/cabildo-de-tijuana-aprueba-ley-de-ingresos-2027-se-preve-captar-mas-de-13-mil-458-mdp/",
+    "fuente": "Zeta Tijuana",
+    "fecha": "2026-11-14",
+    "eje": "Hacienda",
+    "semaforo": "amarillo",
+    "nueva": true,
+    "resumen": "El Cabildo de Tijuana aprobó la Ley de Ingresos 2027 con una recaudación prevista de 13,458 mdp, un crédito revolvente de hasta 200 mdp para contingencias por El Niño (que el alcalde Ismael Burgueño dijo que \"no es deuda\") y una concesión de 7 años a ISA Corporativo para el mantenimiento de puentes, con una abstención."
+  },
+  {
     "titulo": "Crece 25.8% inversión extranjera en BC consolidando liderazgo nacional",
     "url": "https://www.periodismonegro.mx/2026/11/26/crece-25-8-inversion-extranjera-en-bc-consolidando-liderazgo-nacional/",
     "fuente": "Periodismo Negro",
     "fecha": "2026-11-26",
     "eje": "Inversion entrante / expansiones",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "Baja California captó 2,362 millones de dólares de inversión extranjera directa de enero a septiembre de 2026, 25.8% más (484 millones adicionales) y cuarto lugar nacional, según cifras preliminares de la Secretaría de Economía federal que difundió el secretario estatal Kurt Honold. También reportado por Industrial News BC."
   },
   {
@@ -16,7 +36,7 @@
     "fecha": "2026-11-26",
     "eje": "Hacienda",
     "semaforo": "amarillo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "El Pleno del Congreso estatal aprobó el calendario de comparecencias del 2 al 10 de diciembre para analizar las leyes de ingresos y los presupuestos de egresos de 2027, con los siete ayuntamientos, organismos autónomos y poderes; Tijuana abre el 2 de diciembre y la Secretaría de Hacienda cierra el 10."
   },
   {
@@ -26,7 +46,7 @@
     "fecha": "2026-11-23",
     "eje": "Hacienda",
     "semaforo": "rojo",
-    "nueva": true,
+    "nueva": false,
     "resumen": "La diputada federal panista Eva María Vásquez denunció que el Presupuesto de Egresos 2027 recorta para Baja California la salud (de 1,186 a 651 mdp, -47.2%), el agua potable y saneamiento (de 7,500 a 2,000 mdp, -74.4%) y el Distrito de Riego 014 (de 885.5 mdp a cero); son cifras de una legisladora de oposición que la nota no verifica."
   },
   {
@@ -36,7 +56,7 @@
     "fecha": "2026-11-23",
     "eje": "Inversion entrante / expansiones",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "El estado prevé la llegada de 20 empresas y más de 2,100 empleos directos con cuatro nuevos parques industriales en Tijuana (ATISA Park Tijuana South, La Herradura Norte, HubsPark y Natura), con más de 6.5 millones de pies cuadrados; son estimaciones oficiales, sin nombres de firmas ni montos confirmados, y la IED del primer semestre superó los 1,700 mdd."
   },
   {
@@ -46,7 +66,7 @@
     "fecha": "2026-11-21",
     "eje": "Filantropia y responsabilidad social",
     "semaforo": "verde",
-    "nueva": true,
+    "nueva": false,
     "resumen": "El Gobierno de Mexicali recibió de Estructuras y Perfiles (Grupo EyP) una donación en especie de 410 mil pesos en materiales de construcción e impermeabilizantes, que BISOM canalizará a familias vulnerables; aún no se informa cuántas familias serán beneficiadas. También reportado por Periodismo Negro."
   },
   {
